@@ -1,0 +1,7 @@
+# Extensions
+*.json
+*.txt
+*.DS_Store
+
+# Files
+test.py
