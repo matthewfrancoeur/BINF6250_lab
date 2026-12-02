@@ -21,6 +21,7 @@ Hello Reviewer, as you can see, my write up is note done. I have been focused on
 3. Hagberg, A. A., Schult, D. A., & Swart, P. J. (2008). Exploring Network Structure, Dynamics, and Function using NetworkX. Python in Science Conference. https://doi.org/10.25080/TCWV9851
 4. Hunter, J. D. (2007). Matplotlib: A 2D Graphics Environment. Computing in Science & Engineering, 9(3), 90–95. https://doi.org/10.1109/MCSE.2007.55
 5. McKinney, W. (2010). Data Structures for Statistical Computing in Python. SciPy 2010. https://doi.org/10.25080/Majora-92bf1922-00a
+6. OpenStreetMap contributors. (2017). Planet dump retrieved from https://planet.osm.org.
 
-
-
+## Acknowledgments
+Map data copyrighted OpenStreetMap contributors and available from https://www.openstreetmap.org
