@@ -1,0 +1,11 @@
+# Extensions
+*.json
+*.txt
+*.DS_Store
+*.graphml
+
+# Files
+test.py
+
+# Folders 
+__pycache__/
