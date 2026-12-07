@@ -1,11 +1,11 @@
 # Extensions
 *.json
-*.txt
 *.DS_Store
 *.graphml
 
 # Files
 test.py
+proj_notes.txt
 
 # Folders 
 __pycache__/

@@ -2,7 +2,6 @@ import networkx as nx
 import osmnx as ox
 import geopandas as gpd
 import matplotlib.pyplot as plt
-import pandas as pd 
 
 # code adapted from osmnx official examples guide https://github.com/gboeing/osmnx-examples/tree/main/notebooks
 # (01-overview-osmnx.ipynb)
@@ -21,7 +20,7 @@ G_proj = ox.projection.project_graph(G)
 
 # consolidate intersections and rebuild graph topology
 # this reconnects edge geometries to the new consolidated nodes
-G2 = ox.simplification.consolidate_intersections(
+G_proj_simple = ox.simplification.consolidate_intersections(
     G_proj,
     rebuild_graph=True,
     tolerance=15,
@@ -33,7 +32,5 @@ G2 = ox.simplification.consolidate_intersections(
 # save/load graph as a graphml file: this is the best way to save your model
 # for subsequent work later
 
-print(type(G2))
-
 filepath = "./data/portland_test.graphml"
-ox.io.save_graphml(G2, filepath)
+ox.io.save_graphml(G_proj_simple, filepath)
