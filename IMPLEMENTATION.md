@@ -46,11 +46,13 @@ Claude (Sonnet 5.5) was used for the completion of this assignment.
 
 *Explaining:* I used it to explain OpenStreetMap data in general as well as apparent issues in my test graph. Additionally, it was used to understand what state my data was in (projected/unprojected) after simplification, and to explain an indexing warning message.   
 
-*Coding:* conceptualizing and implementing (generating) in the context of this project:   
+*Coding:* conceptualizing and implementing (generating) in the context of this project:
+-autoreloading imported functions   
 -routes specified by edges rather than nodes   
 -graph.nodes() and graph.adj() for graph traversal and data access  
 -road_type() function and subsequent set operations for filtering to preferable edges  
--anti-backtracking code  
+-anti-backtracking code 
+
 
 **Justification:**   
 Increased my efficiency and understanding as well as the efficiency of the code. 
