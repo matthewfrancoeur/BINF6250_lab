@@ -25,11 +25,14 @@ dependencies:
   - click-plugins=1.1.1.2=pyhd8ed1ab_0
   - cligj=0.7.2=pyhd8ed1ab_2
   - cloudpickle=3.1.2=pyhcf101f3_1
+  - colorama=0.4.6=pyhd8ed1ab_1
   - comm=0.2.3=pyhe01879c_0
+  - contextily=1.7.1=pyhd8ed1ab_0
   - contourpy=1.4.0=py315hd85b326_1
   - cpython=3.15.2=py315hd8ed1ab_100
   - cycler=0.12.1=pyhcf101f3_2
   - debugpy=1.8.22=py315h0f4a1ad_1
+  - exceptiongroup=1.3.2=pyh5ded981_0
   - executing=2.3.0=pyhd8ed1ab_0
   - folium=0.20.0=pyhd8ed1ab_0
   - font-ttf-dejavu-sans-mono=2.37=hab24e00_0
@@ -43,8 +46,10 @@ dependencies:
   - freetype=2.14.3=h694c41f_2
   - freexl=2.0.0=ha51acb7_3
   - fribidi=1.0.18=hd115831_0
+  - geographiclib=2.1=pyhd8ed1ab_0
   - geopandas=1.2.0=pyhd8ed1ab_0
   - geopandas-base=1.2.0=pyha770c72_0
+  - geopy=2.5.0=pyhd8ed1ab_0
   - geos=3.14.1=h7be219e_0
   - giflib=6.1.3=had63097_2
   - graphite2=1.3.15=h2fb4741_1
@@ -53,6 +58,7 @@ dependencies:
   - hyperframe=6.1.0=pyhd8ed1ab_0
   - icu=78.3=py313hbf1d544_2
   - idna=3.20=pyh5ded981_0
+  - iniconfig=2.3.1=pyhd8ed1ab_0
   - ipykernel=7.4.0=pyhdba7688_0
   - ipython=9.18.1=pyh53cf698_0
   - ipython_pygments_lexers=1.1.1=pyhd8ed1ab_0
@@ -120,6 +126,7 @@ dependencies:
   - markupsafe=3.0.4=py315h0c08d44_4
   - matplotlib-base=3.11.2=py315hd3c74c8_1
   - matplotlib-inline=0.2.2=pyhd8ed1ab_0
+  - mercantile=1.2.1=pyhd8ed1ab_1
   - minizip=4.2.2=h4aaf3b2_1
   - munkres=1.1.4=pyhd8ed1ab_1
   - muparser=2.3.5=ha9ef990_1
@@ -141,6 +148,7 @@ dependencies:
   - pip=26.2.2=pyh145f28c_2
   - pixman=0.46.4=h2fb4741_3
   - platformdirs=4.14.5=pyh5ded981_0
+  - pluggy=1.7.0=pyh5ded981_0
   - proj=9.9.0=h817a2e3_1
   - prompt-toolkit=3.0.53=pyha770c72_0
   - psutil=7.2.2=py315h54bb5ba_3
@@ -152,6 +160,7 @@ dependencies:
   - pyparsing=3.3.3=pyh5ded981_0
   - pyproj=3.8.0=py315hc968621_3
   - pysocks=1.7.1=pyha55dd90_7
+  - pytest=9.2.0=pyhc364b38_1
   - python=3.15.2=h0abcc05_100_cp315
   - python-abi3=3.15=h97fd899_3
   - python-dateutil=4.0.0=pyh5ded981_0
@@ -166,6 +175,7 @@ dependencies:
   - rio-vrt=0.3.1=pyhd8ed1ab_1
   - scikit-learn=1.9.1=np2py315h607eb07_1
   - scipy=1.18.1=py315h7e9e94e_2
+  - setuptools=84.2.1=pyhe730653_0
   - shapely=2.2.0=np2py315h0bfd8c6_0
   - snappy=1.3.1=hcfd2a98_1
   - snuggs=1.4.7=pyhd8ed1ab_2
@@ -173,6 +183,7 @@ dependencies:
   - stack_data=0.6.3=pyhd8ed1ab_1
   - threadpoolctl=3.8.0=pyhc455866_0
   - tk=8.6.13=ha6c374e_4
+  - tomli=2.5.0=pyh5ded981_0
   - tornado=6.6.1=py315h218ee3b_0
   - traitlets=5.16.1=pyhcf101f3_0
   - typing_extensions=4.16.0=pyhcf101f3_0
